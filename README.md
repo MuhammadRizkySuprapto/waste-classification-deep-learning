@@ -15,16 +15,16 @@ The main objective is to compare model performance and provide an interactive ap
 ## Dashboard Preview
 
 ### 1. Overview
-![Overview](assets/dashboard/overview.png)
+![Overview](assets/dashboard/Overview.png)
 
 ### 2. Waste Classification
-![Waste Classification](assets/dashboard/classify_waste.png)
+![Waste Classification](assets/dashboard/Classify_Waste.png)
 
 ### 3. Model Analytics
-![Model Analytics](assets/dashboard/model_analytics.png)
+![Model Analytics](assets/dashboard/Model_Analytics.png)
 
 ### 4. About CIRCLO
-![About CIRCLO](assets/dashboard/about_circlo.png)
+![About CIRCLO](assets/dashboard/About_Circlo.png)
 
 ## Dataset
 
