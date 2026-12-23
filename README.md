@@ -24,7 +24,7 @@ The main objective is to compare model performance and provide an interactive ap
 ![Model Analytics](assets/dashboard/Model_Analytics.png)
 
 ### 4. About CIRCLO
-![About CIRCLO](assets/dashboard/About_Circlo.png)
+![About CIRCLO](assets/dashboard/About_CIRCLO.png)
 
 ## Dataset
 
