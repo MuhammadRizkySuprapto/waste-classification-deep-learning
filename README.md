@@ -232,7 +232,7 @@ waste-classification-deep-learning/
 ├── .gitattributes
 ├── .gitignore
 └── README.md
-
+```
 ## Technologies Used
 
 - Python
@@ -253,6 +253,6 @@ waste-classification-deep-learning/
 
 ## Author
 
-**Muhammad Rizky Suprapto**
+**Muhammad Rizky Suprapto - 202310370311454**
 
 Deep Learning-Based Multi-Class Waste Classification from Images Using CNN and MobileNetV2.
